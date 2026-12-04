@@ -165,6 +165,6 @@ void loop() {
 
 ## © Copyright & Nutzungsrechte
 
-**Copyright © 2026 [Dein Name / GitHub-Handle]. Alle Rechte vorbehalten.**
+**Copyright © 2026. Alle Rechte vorbehalten.**
 
 Der Quellcode und die Dokumentation in diesem Repository sind urheberrechtlich geschützt. Ohne ausdrückliche schriftliche Genehmigung des Urhebers ist es nicht gestattet, dieses Projekt oder Teile davon zu kopieren, zu verändern, weiterzuverbreiten oder kommerziell zu nutzen.
