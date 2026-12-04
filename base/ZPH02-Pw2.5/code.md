@@ -1,11 +1,6 @@
 # 🌫️ ZPH02 PM2.5 Air Quality Monitor (ESP32)
 
-![Platform](https://shields.io)
-![Framework](https://shields.io)
-![Sensor](https://shields.io)
-![Copyright](https://shields.io)
-
-Dieses Repository enthält den Schaltplan, die Aufbauanleitung und den Arduino-Sketch zur sicheren Anbindung des **Winsen ZPH02 PM2.5 Feinstaubsensors** an ein **Wemos D1 R32** Board (ESP32 im Arduino-UNO-Formfaktor) über das PWM-Signal.
+Dieses Repository enthält den Schaltplan, die Aufbauanleitung und den Arduino-Sketch zur sicheren Anbindung des **Winsen ZPH02 PM2.5 Feinstaubsensors** an ein **Esp32** Board (ESP32 im Arduino-UNO-Formfaktor) über das PWM-Signal.
 
 ---
 
@@ -79,6 +74,27 @@ zph02-esp32-pm25/
     └── zph02_pm25.ino        # Arduino-Sketch
 ```
 ![Hardware Wiring Diagram](./sketch.svg)
+
+```mermaid
+flowchart LR
+    Sensor["🌫️ ZPH02 Sensor (5V)"]
+    Wemos5V["⚡ Wemos 5V Pin"]
+    WemosGND["⏚ Wemos GND Pin"]
+    R1["🔌 Widerstand R1 (1 kΩ)"]
+    Knoten(("Verbindungspunkt\n(3.33V sicher)"))
+    R2["🔌 Widerstand R2 (2 kΩ)"]
+    WemosD4["📟 Wemos Pin D4 (IO17)"]
+
+    Sensor -- "VCC (+5V)" --> Wemos5V
+    Sensor -- "GND" --> WemosGND
+    Sensor -- "PWM PM2.5 (5V)" --> R1
+    R1 --> Knoten
+    Knoten -- "3.33V Signal" --> WemosD4
+    Knoten --> R2
+    R2 -- "Masse" --> WemosGND
+```
+
+
 ---
 
 ## 💻 Installation & Einrichtung
