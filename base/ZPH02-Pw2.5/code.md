@@ -3,6 +3,10 @@
 Dieses Repository enthält den Schaltplan, die Aufbauanleitung und den Arduino-Sketch zur sicheren Anbindung des **Winsen ZPH02 PM2.5 Feinstaubsensors** an ein **Esp32** Board (ESP32 im Arduino-UNO-Formfaktor) über das PWM-Signal.
 
 ---
+## Links
+
+https://www.winsen-sensor.com/product/zph02.html
+---
 
 ## ⚠️ Sicherheitshinweis (Spannungspegel)
 
