@@ -62,17 +62,6 @@ ZPH02 [PWM PM2.5] ────[ 1 kΩ (R1) ]────┬────[ 2 kΩ (
 *(Hinweis: Auf dem Wemos D1 R32 entspricht der digitale Pin **D4** dem ESP32-GPIO **17**).*
 
 ---
-
-## 📁 Repository-Struktur
-
-Empfohlene Struktur für dein GitHub-Projekt:
-
-```text
-zph02-esp32-pm25/
-├── README.md                 # Diese Dokumentation
-└── src/
-    └── zph02_pm25.ino        # Arduino-Sketch
-```
 ![Hardware Wiring Diagram](./sketch.svg)
 
 ```mermaid
@@ -98,16 +87,8 @@ flowchart LR
 ---
 
 ## 💻 Installation & Einrichtung
-
-1. **Arduino IDE installieren:** Lade die aktuelle [Arduino IDE](https://arduino.cc) herunter.
-2. **ESP32-Support hinzufügen:**
-   * Gehe zu *Datei → Voreinstellungen* und füge unter *Zusätzliche Boardverwalter-URLs* folgende URL hinzu:  
-     `https://githubusercontent.com`
-   * Öffne *Werkzeuge → Board → Boardverwalter*, suche nach **esp32** (von Espressif Systems) und installiere das Paket.
-3. **Board & Port wählen:**
-   * *Werkzeuge → Board → esp32 → **WEMOS D1 R32*** (alternativ **ESP32 Dev Module**).
-   * *Werkzeuge → Port* → Entsprechenden COM-Port auswählen.
-4. **Code hochladen:** Öffne `src/zph02_pm25.ino` und klicke auf **Hochladen**.
+1. Verkabele das *Board* mit dem Sensor.
+2. **Code hochladen:** Öffne den Code und klicke auf **Hochladen**.
 
 ---
 
@@ -186,3 +167,7 @@ void loop() {
 **Copyright © 2026. Alle Rechte vorbehalten.**
 
 Der Quellcode und die Dokumentation in diesem Repository sind urheberrechtlich geschützt. Ohne ausdrückliche schriftliche Genehmigung des Urhebers ist es nicht gestattet, dieses Projekt oder Teile davon zu kopieren, zu verändern, weiterzuverbreiten oder kommerziell zu nutzen.
+
+
+---
+**Transparenzhinweis:** *Teile wurden mit KI generiert.*
